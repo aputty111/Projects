@@ -1,0 +1,27 @@
+{
+  "cases": 120,
+  "dense": {
+    "recall@1": 0.36666666666666664,
+    "recall@3": 0.9666666666666667,
+    "median_ms": 0.211
+  },
+  "hybrid": {
+    "recall@1": 0.3333333333333333,
+    "recall@3": 0.9833333333333333,
+    "median_ms": 0.228
+  },
+  "rerank": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "median_ms": 0.299
+  },
+  "cross": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "median_ms": 0.313
+  },
+  "correct": 120,
+  "cited": 120,
+  "routed": 120,
+  "answered_mismatch_rate": 0.0
+}

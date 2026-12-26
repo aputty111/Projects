@@ -1,0 +1,7 @@
+HTTP load only. See stats for model costs.
+{
+  "requests": 100,
+  "p95_ms": 171.82,
+  "failures": 0,
+  "mean_model_usd": 0
+}

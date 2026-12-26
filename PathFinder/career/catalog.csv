@@ -1,0 +1,13 @@
+id,title,odia,skills,skills_or,project,project_or,weeks,field
+data,Data analyst,ଡାଟା ବିଶ୍ଳେଷକ,statistics|SQL|charts,ପରିସଂଖ୍ୟାନ|ଏସକ୍ୟୁଏଲ୍|ଚାର୍ଟ,Compare two seasons of team scores.,ଦୁଇ ଋତୁର ଦଳୀୟ ସ୍କୋର ତୁଳନା କରନ୍ତୁ।,4,analytics
+web,Web developer,ୱେବ୍ ଡେଭେଲପର୍,coding|HTML|design,କୋଡିଂ|ଏଚଟିଏମଏଲ୍|ଡିଜାଇନ୍,Build an accessible school event calendar.,ସ୍କୁଲ କାର୍ଯ୍ୟକ୍ରମ ପାଇଁ କ୍ୟାଲେଣ୍ଡର ତିଆରି କରନ୍ତୁ।,6,software
+ml,Machine learning engineer,ମେସିନ୍ ଲର୍ଣ୍ଣିଂ ଇଞ୍ଜିନିୟର,coding|statistics|Python,କୋଡିଂ|ପରିସଂଖ୍ୟାନ|ପାଇଥନ୍,Train and test a plant classifier.,ଉଦ୍ଭିଦ ଚିହ୍ନଟ ପାଇଁ ଏକ ମଡେଲ ତିଆରି କରି ପରୀକ୍ଷା କରନ୍ତୁ।,8,software
+ux,UX designer,ୟୁଏକ୍ସ ଡିଜାଇନର୍,design|research|drawing,ଡିଜାଇନ୍|ଗବେଷଣା|ଚିତ୍ରାଙ୍କନ,Prototype a library search screen.,ଲାଇବ୍ରେରୀ ସନ୍ଧାନ ପୃଷ୍ଠାର ନମୁନା ତିଆରି କରନ୍ତୁ।,3,creative
+writer,Technical writer,ପ୍ରାଯୁକ୍ତିକ ଲେଖକ,writing|research|editing,ଲେଖନ|ଗବେଷଣା|ସମ୍ପାଦନା,Write a beginner guide to a spreadsheet.,ସ୍ପ୍ରେଡସିଟ୍ ପାଇଁ ପ୍ରାରମ୍ଭିକ ଗାଇଡ୍ ଲେଖନ୍ତୁ।,2,creative
+teacher,Math teacher,ଗଣିତ ଶିକ୍ଷକ,math|communication|planning,ଗଣିତ|ଯୋଗାଯୋଗ|ଯୋଜନା,Design a lesson on fractions.,ଭଗ୍ନାଂଶ ଉପରେ ଏକ ପାଠ ଯୋଜନା କରନ୍ତୁ।,3,education
+finance,Financial analyst,ଆର୍ଥିକ ବିଶ୍ଳେଷକ,math|statistics|spreadsheets,ଗଣିତ|ପରିସଂଖ୍ୟାନ|ସ୍ପ୍ରେଡସିଟ୍,Model a fictional club budget.,ଏକ କାଳ୍ପନିକ କ୍ଲବର ବଜେଟ୍ ତିଆରି କରନ୍ତୁ।,5,analytics
+game,Game developer,ଗେମ୍ ଡେଭେଲପର୍,coding|math|design,କୋଡିଂ|ଗଣିତ|ଡିଜାଇନ୍,Create a puzzle with three levels.,ତିନି ସ୍ତରର ପଜଲ୍ ତିଆରି କରନ୍ତୁ।,7,software
+editor,Video editor,ଭିଡିଓ ସମ୍ପାଦକ,editing|design|storytelling,ସମ୍ପାଦନା|ଡିଜାଇନ୍|କାହାଣୀ କଥନ,Edit a one minute nature film.,ଏକ ମିନିଟର ପ୍ରକୃତି ଚଳଚ୍ଚିତ୍ର ସମ୍ପାଦନ କରନ୍ତୁ।,4,creative
+bio,Field biologist,କ୍ଷେତ୍ର ଜୀବବିଜ୍ଞାନୀ,biology|research|statistics,ଜୀବବିଜ୍ଞାନ|ଗବେଷଣା|ପରିସଂଖ୍ୟାନ,Chart local bird sightings.,ସ୍ଥାନୀୟ ପକ୍ଷୀ ଦର୍ଶନର ଚାର୍ଟ ତିଆରି କରନ୍ତୁ।,6,science
+journal,Journalist,ସାମ୍ବାଦିକ,writing|communication|research,ଲେଖନ|ଯୋଗାଯୋଗ|ଗବେଷଣା,Report on a school event.,ସ୍କୁଲ କାର୍ଯ୍ୟକ୍ରମ ଉପରେ ରିପୋର୍ଟ ଲେଖନ୍ତୁ।,2,creative
+civil,Civil engineer,ସିଭିଲ୍ ଇଞ୍ଜିନିୟର,math|drawing|planning,ଗଣିତ|ଚିତ୍ରାଙ୍କନ|ଯୋଜନା,Sketch a pedestrian path.,ପାଦଚାରୀ ରାସ୍ତାର ଚିତ୍ର ଆଙ୍କନ୍ତୁ।,5,engineering

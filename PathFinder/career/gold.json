@@ -1,0 +1,962 @@
+[
+  {
+    "question": "What skills does a Field biologist need?",
+    "answer": "biology, research, statistics",
+    "source": "bio",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What should a Field biologist learn?",
+    "answer": "biology, research, statistics",
+    "source": "bio",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "Describe a practice project for a Field biologist",
+    "answer": "Chart local bird sightings.",
+    "source": "bio",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What could a Field biologist build?",
+    "answer": "Chart local bird sightings.",
+    "source": "bio",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "How many weeks is the Field biologist project?",
+    "answer": "6",
+    "source": "bio",
+    "section": "weeks",
+    "language": "en",
+    "route": "sql"
+  },
+  {
+    "question": "କ୍ଷେତ୍ର ଜୀବବିଜ୍ଞାନୀ ପାଇଁ କେଉଁ ଦକ୍ଷତା ଦରକାର?",
+    "answer": "ଜୀବବିଜ୍ଞାନ, ଗବେଷଣା, ପରିସଂଖ୍ୟାନ",
+    "source": "bio",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "କ୍ଷେତ୍ର ଜୀବବିଜ୍ଞାନୀ ପାଇଁ କଣ ଶିଖିବି?",
+    "answer": "ଜୀବବିଜ୍ଞାନ, ଗବେଷଣା, ପରିସଂଖ୍ୟାନ",
+    "source": "bio",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "କ୍ଷେତ୍ର ଜୀବବିଜ୍ଞାନୀ ପାଇଁ ପ୍ରକଳ୍ପ",
+    "answer": "ସ୍ଥାନୀୟ ପକ୍ଷୀ ଦର୍ଶନର ଚାର୍ଟ ତିଆରି କରନ୍ତୁ।",
+    "source": "bio",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "କ୍ଷେତ୍ର ଜୀବବିଜ୍ଞାନୀ ପାଇଁ ଅଭ୍ୟାସ",
+    "answer": "ସ୍ଥାନୀୟ ପକ୍ଷୀ ଦର୍ଶନର ଚାର୍ଟ ତିଆରି କରନ୍ତୁ।",
+    "source": "bio",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "କ୍ଷେତ୍ର ଜୀବବିଜ୍ଞାନୀ ପ୍ରକଳ୍ପ କେତେ ସପ୍ତାହ?",
+    "answer": "6",
+    "source": "bio",
+    "section": "weeks",
+    "language": "or",
+    "route": "sql"
+  },
+  {
+    "question": "What skills does a Civil engineer need?",
+    "answer": "math, drawing, planning",
+    "source": "civil",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What should a Civil engineer learn?",
+    "answer": "math, drawing, planning",
+    "source": "civil",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "Describe a practice project for a Civil engineer",
+    "answer": "Sketch a pedestrian path.",
+    "source": "civil",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What could a Civil engineer build?",
+    "answer": "Sketch a pedestrian path.",
+    "source": "civil",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "How many weeks is the Civil engineer project?",
+    "answer": "5",
+    "source": "civil",
+    "section": "weeks",
+    "language": "en",
+    "route": "sql"
+  },
+  {
+    "question": "ସିଭିଲ୍ ଇଞ୍ଜିନିୟର ପାଇଁ କେଉଁ ଦକ୍ଷତା ଦରକାର?",
+    "answer": "ଗଣିତ, ଚିତ୍ରାଙ୍କନ, ଯୋଜନା",
+    "source": "civil",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ସିଭିଲ୍ ଇଞ୍ଜିନିୟର ପାଇଁ କଣ ଶିଖିବି?",
+    "answer": "ଗଣିତ, ଚିତ୍ରାଙ୍କନ, ଯୋଜନା",
+    "source": "civil",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ସିଭିଲ୍ ଇଞ୍ଜିନିୟର ପାଇଁ ପ୍ରକଳ୍ପ",
+    "answer": "ପାଦଚାରୀ ରାସ୍ତାର ଚିତ୍ର ଆଙ୍କନ୍ତୁ।",
+    "source": "civil",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ସିଭିଲ୍ ଇଞ୍ଜିନିୟର ପାଇଁ ଅଭ୍ୟାସ",
+    "answer": "ପାଦଚାରୀ ରାସ୍ତାର ଚିତ୍ର ଆଙ୍କନ୍ତୁ।",
+    "source": "civil",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ସିଭିଲ୍ ଇଞ୍ଜିନିୟର ପ୍ରକଳ୍ପ କେତେ ସପ୍ତାହ?",
+    "answer": "5",
+    "source": "civil",
+    "section": "weeks",
+    "language": "or",
+    "route": "sql"
+  },
+  {
+    "question": "What skills does a Data analyst need?",
+    "answer": "statistics, SQL, charts",
+    "source": "data",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What should a Data analyst learn?",
+    "answer": "statistics, SQL, charts",
+    "source": "data",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "Describe a practice project for a Data analyst",
+    "answer": "Compare two seasons of team scores.",
+    "source": "data",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What could a Data analyst build?",
+    "answer": "Compare two seasons of team scores.",
+    "source": "data",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "How many weeks is the Data analyst project?",
+    "answer": "4",
+    "source": "data",
+    "section": "weeks",
+    "language": "en",
+    "route": "sql"
+  },
+  {
+    "question": "ଡାଟା ବିଶ୍ଳେଷକ ପାଇଁ କେଉଁ ଦକ୍ଷତା ଦରକାର?",
+    "answer": "ପରିସଂଖ୍ୟାନ, ଏସକ୍ୟୁଏଲ୍, ଚାର୍ଟ",
+    "source": "data",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଡାଟା ବିଶ୍ଳେଷକ ପାଇଁ କଣ ଶିଖିବି?",
+    "answer": "ପରିସଂଖ୍ୟାନ, ଏସକ୍ୟୁଏଲ୍, ଚାର୍ଟ",
+    "source": "data",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଡାଟା ବିଶ୍ଳେଷକ ପାଇଁ ପ୍ରକଳ୍ପ",
+    "answer": "ଦୁଇ ଋତୁର ଦଳୀୟ ସ୍କୋର ତୁଳନା କରନ୍ତୁ।",
+    "source": "data",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଡାଟା ବିଶ୍ଳେଷକ ପାଇଁ ଅଭ୍ୟାସ",
+    "answer": "ଦୁଇ ଋତୁର ଦଳୀୟ ସ୍କୋର ତୁଳନା କରନ୍ତୁ।",
+    "source": "data",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଡାଟା ବିଶ୍ଳେଷକ ପ୍ରକଳ୍ପ କେତେ ସପ୍ତାହ?",
+    "answer": "4",
+    "source": "data",
+    "section": "weeks",
+    "language": "or",
+    "route": "sql"
+  },
+  {
+    "question": "What skills does a Video editor need?",
+    "answer": "editing, design, storytelling",
+    "source": "editor",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What should a Video editor learn?",
+    "answer": "editing, design, storytelling",
+    "source": "editor",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "Describe a practice project for a Video editor",
+    "answer": "Edit a one minute nature film.",
+    "source": "editor",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What could a Video editor build?",
+    "answer": "Edit a one minute nature film.",
+    "source": "editor",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "How many weeks is the Video editor project?",
+    "answer": "4",
+    "source": "editor",
+    "section": "weeks",
+    "language": "en",
+    "route": "sql"
+  },
+  {
+    "question": "ଭିଡିଓ ସମ୍ପାଦକ ପାଇଁ କେଉଁ ଦକ୍ଷତା ଦରକାର?",
+    "answer": "ସମ୍ପାଦନା, ଡିଜାଇନ୍, କାହାଣୀ କଥନ",
+    "source": "editor",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଭିଡିଓ ସମ୍ପାଦକ ପାଇଁ କଣ ଶିଖିବି?",
+    "answer": "ସମ୍ପାଦନା, ଡିଜାଇନ୍, କାହାଣୀ କଥନ",
+    "source": "editor",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଭିଡିଓ ସମ୍ପାଦକ ପାଇଁ ପ୍ରକଳ୍ପ",
+    "answer": "ଏକ ମିନିଟର ପ୍ରକୃତି ଚଳଚ୍ଚିତ୍ର ସମ୍ପାଦନ କରନ୍ତୁ।",
+    "source": "editor",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଭିଡିଓ ସମ୍ପାଦକ ପାଇଁ ଅଭ୍ୟାସ",
+    "answer": "ଏକ ମିନିଟର ପ୍ରକୃତି ଚଳଚ୍ଚିତ୍ର ସମ୍ପାଦନ କରନ୍ତୁ।",
+    "source": "editor",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଭିଡିଓ ସମ୍ପାଦକ ପ୍ରକଳ୍ପ କେତେ ସପ୍ତାହ?",
+    "answer": "4",
+    "source": "editor",
+    "section": "weeks",
+    "language": "or",
+    "route": "sql"
+  },
+  {
+    "question": "What skills does a Financial analyst need?",
+    "answer": "math, statistics, spreadsheets",
+    "source": "finance",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What should a Financial analyst learn?",
+    "answer": "math, statistics, spreadsheets",
+    "source": "finance",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "Describe a practice project for a Financial analyst",
+    "answer": "Model a fictional club budget.",
+    "source": "finance",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What could a Financial analyst build?",
+    "answer": "Model a fictional club budget.",
+    "source": "finance",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "How many weeks is the Financial analyst project?",
+    "answer": "5",
+    "source": "finance",
+    "section": "weeks",
+    "language": "en",
+    "route": "sql"
+  },
+  {
+    "question": "ଆର୍ଥିକ ବିଶ୍ଳେଷକ ପାଇଁ କେଉଁ ଦକ୍ଷତା ଦରକାର?",
+    "answer": "ଗଣିତ, ପରିସଂଖ୍ୟାନ, ସ୍ପ୍ରେଡସିଟ୍",
+    "source": "finance",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଆର୍ଥିକ ବିଶ୍ଳେଷକ ପାଇଁ କଣ ଶିଖିବି?",
+    "answer": "ଗଣିତ, ପରିସଂଖ୍ୟାନ, ସ୍ପ୍ରେଡସିଟ୍",
+    "source": "finance",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଆର୍ଥିକ ବିଶ୍ଳେଷକ ପାଇଁ ପ୍ରକଳ୍ପ",
+    "answer": "ଏକ କାଳ୍ପନିକ କ୍ଲବର ବଜେଟ୍ ତିଆରି କରନ୍ତୁ।",
+    "source": "finance",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଆର୍ଥିକ ବିଶ୍ଳେଷକ ପାଇଁ ଅଭ୍ୟାସ",
+    "answer": "ଏକ କାଳ୍ପନିକ କ୍ଲବର ବଜେଟ୍ ତିଆରି କରନ୍ତୁ।",
+    "source": "finance",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଆର୍ଥିକ ବିଶ୍ଳେଷକ ପ୍ରକଳ୍ପ କେତେ ସପ୍ତାହ?",
+    "answer": "5",
+    "source": "finance",
+    "section": "weeks",
+    "language": "or",
+    "route": "sql"
+  },
+  {
+    "question": "What skills does a Game developer need?",
+    "answer": "coding, math, design",
+    "source": "game",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What should a Game developer learn?",
+    "answer": "coding, math, design",
+    "source": "game",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "Describe a practice project for a Game developer",
+    "answer": "Create a puzzle with three levels.",
+    "source": "game",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What could a Game developer build?",
+    "answer": "Create a puzzle with three levels.",
+    "source": "game",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "How many weeks is the Game developer project?",
+    "answer": "7",
+    "source": "game",
+    "section": "weeks",
+    "language": "en",
+    "route": "sql"
+  },
+  {
+    "question": "ଗେମ୍ ଡେଭେଲପର୍ ପାଇଁ କେଉଁ ଦକ୍ଷତା ଦରକାର?",
+    "answer": "କୋଡିଂ, ଗଣିତ, ଡିଜାଇନ୍",
+    "source": "game",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଗେମ୍ ଡେଭେଲପର୍ ପାଇଁ କଣ ଶିଖିବି?",
+    "answer": "କୋଡିଂ, ଗଣିତ, ଡିଜାଇନ୍",
+    "source": "game",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଗେମ୍ ଡେଭେଲପର୍ ପାଇଁ ପ୍ରକଳ୍ପ",
+    "answer": "ତିନି ସ୍ତରର ପଜଲ୍ ତିଆରି କରନ୍ତୁ।",
+    "source": "game",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଗେମ୍ ଡେଭେଲପର୍ ପାଇଁ ଅଭ୍ୟାସ",
+    "answer": "ତିନି ସ୍ତରର ପଜଲ୍ ତିଆରି କରନ୍ତୁ।",
+    "source": "game",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଗେମ୍ ଡେଭେଲପର୍ ପ୍ରକଳ୍ପ କେତେ ସପ୍ତାହ?",
+    "answer": "7",
+    "source": "game",
+    "section": "weeks",
+    "language": "or",
+    "route": "sql"
+  },
+  {
+    "question": "What skills does a Journalist need?",
+    "answer": "writing, communication, research",
+    "source": "journal",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What should a Journalist learn?",
+    "answer": "writing, communication, research",
+    "source": "journal",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "Describe a practice project for a Journalist",
+    "answer": "Report on a school event.",
+    "source": "journal",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What could a Journalist build?",
+    "answer": "Report on a school event.",
+    "source": "journal",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "How many weeks is the Journalist project?",
+    "answer": "2",
+    "source": "journal",
+    "section": "weeks",
+    "language": "en",
+    "route": "sql"
+  },
+  {
+    "question": "ସାମ୍ବାଦିକ ପାଇଁ କେଉଁ ଦକ୍ଷତା ଦରକାର?",
+    "answer": "ଲେଖନ, ଯୋଗାଯୋଗ, ଗବେଷଣା",
+    "source": "journal",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ସାମ୍ବାଦିକ ପାଇଁ କଣ ଶିଖିବି?",
+    "answer": "ଲେଖନ, ଯୋଗାଯୋଗ, ଗବେଷଣା",
+    "source": "journal",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ସାମ୍ବାଦିକ ପାଇଁ ପ୍ରକଳ୍ପ",
+    "answer": "ସ୍କୁଲ କାର୍ଯ୍ୟକ୍ରମ ଉପରେ ରିପୋର୍ଟ ଲେଖନ୍ତୁ।",
+    "source": "journal",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ସାମ୍ବାଦିକ ପାଇଁ ଅଭ୍ୟାସ",
+    "answer": "ସ୍କୁଲ କାର୍ଯ୍ୟକ୍ରମ ଉପରେ ରିପୋର୍ଟ ଲେଖନ୍ତୁ।",
+    "source": "journal",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ସାମ୍ବାଦିକ ପ୍ରକଳ୍ପ କେତେ ସପ୍ତାହ?",
+    "answer": "2",
+    "source": "journal",
+    "section": "weeks",
+    "language": "or",
+    "route": "sql"
+  },
+  {
+    "question": "What skills does a Machine learning engineer need?",
+    "answer": "coding, statistics, Python",
+    "source": "ml",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What should a Machine learning engineer learn?",
+    "answer": "coding, statistics, Python",
+    "source": "ml",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "Describe a practice project for a Machine learning engineer",
+    "answer": "Train and test a plant classifier.",
+    "source": "ml",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What could a Machine learning engineer build?",
+    "answer": "Train and test a plant classifier.",
+    "source": "ml",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "How many weeks is the Machine learning engineer project?",
+    "answer": "8",
+    "source": "ml",
+    "section": "weeks",
+    "language": "en",
+    "route": "sql"
+  },
+  {
+    "question": "ମେସିନ୍ ଲର୍ଣ୍ଣିଂ ଇଞ୍ଜିନିୟର ପାଇଁ କେଉଁ ଦକ୍ଷତା ଦରକାର?",
+    "answer": "କୋଡିଂ, ପରିସଂଖ୍ୟାନ, ପାଇଥନ୍",
+    "source": "ml",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ମେସିନ୍ ଲର୍ଣ୍ଣିଂ ଇଞ୍ଜିନିୟର ପାଇଁ କଣ ଶିଖିବି?",
+    "answer": "କୋଡିଂ, ପରିସଂଖ୍ୟାନ, ପାଇଥନ୍",
+    "source": "ml",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ମେସିନ୍ ଲର୍ଣ୍ଣିଂ ଇଞ୍ଜିନିୟର ପାଇଁ ପ୍ରକଳ୍ପ",
+    "answer": "ଉଦ୍ଭିଦ ଚିହ୍ନଟ ପାଇଁ ଏକ ମଡେଲ ତିଆରି କରି ପରୀକ୍ଷା କରନ୍ତୁ।",
+    "source": "ml",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ମେସିନ୍ ଲର୍ଣ୍ଣିଂ ଇଞ୍ଜିନିୟର ପାଇଁ ଅଭ୍ୟାସ",
+    "answer": "ଉଦ୍ଭିଦ ଚିହ୍ନଟ ପାଇଁ ଏକ ମଡେଲ ତିଆରି କରି ପରୀକ୍ଷା କରନ୍ତୁ।",
+    "source": "ml",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ମେସିନ୍ ଲର୍ଣ୍ଣିଂ ଇଞ୍ଜିନିୟର ପ୍ରକଳ୍ପ କେତେ ସପ୍ତାହ?",
+    "answer": "8",
+    "source": "ml",
+    "section": "weeks",
+    "language": "or",
+    "route": "sql"
+  },
+  {
+    "question": "What skills does a Math teacher need?",
+    "answer": "math, communication, planning",
+    "source": "teacher",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What should a Math teacher learn?",
+    "answer": "math, communication, planning",
+    "source": "teacher",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "Describe a practice project for a Math teacher",
+    "answer": "Design a lesson on fractions.",
+    "source": "teacher",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What could a Math teacher build?",
+    "answer": "Design a lesson on fractions.",
+    "source": "teacher",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "How many weeks is the Math teacher project?",
+    "answer": "3",
+    "source": "teacher",
+    "section": "weeks",
+    "language": "en",
+    "route": "sql"
+  },
+  {
+    "question": "ଗଣିତ ଶିକ୍ଷକ ପାଇଁ କେଉଁ ଦକ୍ଷତା ଦରକାର?",
+    "answer": "ଗଣିତ, ଯୋଗାଯୋଗ, ଯୋଜନା",
+    "source": "teacher",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଗଣିତ ଶିକ୍ଷକ ପାଇଁ କଣ ଶିଖିବି?",
+    "answer": "ଗଣିତ, ଯୋଗାଯୋଗ, ଯୋଜନା",
+    "source": "teacher",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଗଣିତ ଶିକ୍ଷକ ପାଇଁ ପ୍ରକଳ୍ପ",
+    "answer": "ଭଗ୍ନାଂଶ ଉପରେ ଏକ ପାଠ ଯୋଜନା କରନ୍ତୁ।",
+    "source": "teacher",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଗଣିତ ଶିକ୍ଷକ ପାଇଁ ଅଭ୍ୟାସ",
+    "answer": "ଭଗ୍ନାଂଶ ଉପରେ ଏକ ପାଠ ଯୋଜନା କରନ୍ତୁ।",
+    "source": "teacher",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ଗଣିତ ଶିକ୍ଷକ ପ୍ରକଳ୍ପ କେତେ ସପ୍ତାହ?",
+    "answer": "3",
+    "source": "teacher",
+    "section": "weeks",
+    "language": "or",
+    "route": "sql"
+  },
+  {
+    "question": "What skills does a UX designer need?",
+    "answer": "design, research, drawing",
+    "source": "ux",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What should a UX designer learn?",
+    "answer": "design, research, drawing",
+    "source": "ux",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "Describe a practice project for a UX designer",
+    "answer": "Prototype a library search screen.",
+    "source": "ux",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What could a UX designer build?",
+    "answer": "Prototype a library search screen.",
+    "source": "ux",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "How many weeks is the UX designer project?",
+    "answer": "3",
+    "source": "ux",
+    "section": "weeks",
+    "language": "en",
+    "route": "sql"
+  },
+  {
+    "question": "ୟୁଏକ୍ସ ଡିଜାଇନର୍ ପାଇଁ କେଉଁ ଦକ୍ଷତା ଦରକାର?",
+    "answer": "ଡିଜାଇନ୍, ଗବେଷଣା, ଚିତ୍ରାଙ୍କନ",
+    "source": "ux",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ୟୁଏକ୍ସ ଡିଜାଇନର୍ ପାଇଁ କଣ ଶିଖିବି?",
+    "answer": "ଡିଜାଇନ୍, ଗବେଷଣା, ଚିତ୍ରାଙ୍କନ",
+    "source": "ux",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ୟୁଏକ୍ସ ଡିଜାଇନର୍ ପାଇଁ ପ୍ରକଳ୍ପ",
+    "answer": "ଲାଇବ୍ରେରୀ ସନ୍ଧାନ ପୃଷ୍ଠାର ନମୁନା ତିଆରି କରନ୍ତୁ।",
+    "source": "ux",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ୟୁଏକ୍ସ ଡିଜାଇନର୍ ପାଇଁ ଅଭ୍ୟାସ",
+    "answer": "ଲାଇବ୍ରେରୀ ସନ୍ଧାନ ପୃଷ୍ଠାର ନମୁନା ତିଆରି କରନ୍ତୁ।",
+    "source": "ux",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ୟୁଏକ୍ସ ଡିଜାଇନର୍ ପ୍ରକଳ୍ପ କେତେ ସପ୍ତାହ?",
+    "answer": "3",
+    "source": "ux",
+    "section": "weeks",
+    "language": "or",
+    "route": "sql"
+  },
+  {
+    "question": "What skills does a Web developer need?",
+    "answer": "coding, HTML, design",
+    "source": "web",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What should a Web developer learn?",
+    "answer": "coding, HTML, design",
+    "source": "web",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "Describe a practice project for a Web developer",
+    "answer": "Build an accessible school event calendar.",
+    "source": "web",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What could a Web developer build?",
+    "answer": "Build an accessible school event calendar.",
+    "source": "web",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "How many weeks is the Web developer project?",
+    "answer": "6",
+    "source": "web",
+    "section": "weeks",
+    "language": "en",
+    "route": "sql"
+  },
+  {
+    "question": "ୱେବ୍ ଡେଭେଲପର୍ ପାଇଁ କେଉଁ ଦକ୍ଷତା ଦରକାର?",
+    "answer": "କୋଡିଂ, ଏଚଟିଏମଏଲ୍, ଡିଜାଇନ୍",
+    "source": "web",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ୱେବ୍ ଡେଭେଲପର୍ ପାଇଁ କଣ ଶିଖିବି?",
+    "answer": "କୋଡିଂ, ଏଚଟିଏମଏଲ୍, ଡିଜାଇନ୍",
+    "source": "web",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ୱେବ୍ ଡେଭେଲପର୍ ପାଇଁ ପ୍ରକଳ୍ପ",
+    "answer": "ସ୍କୁଲ କାର୍ଯ୍ୟକ୍ରମ ପାଇଁ କ୍ୟାଲେଣ୍ଡର ତିଆରି କରନ୍ତୁ।",
+    "source": "web",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ୱେବ୍ ଡେଭେଲପର୍ ପାଇଁ ଅଭ୍ୟାସ",
+    "answer": "ସ୍କୁଲ କାର୍ଯ୍ୟକ୍ରମ ପାଇଁ କ୍ୟାଲେଣ୍ଡର ତିଆରି କରନ୍ତୁ।",
+    "source": "web",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ୱେବ୍ ଡେଭେଲପର୍ ପ୍ରକଳ୍ପ କେତେ ସପ୍ତାହ?",
+    "answer": "6",
+    "source": "web",
+    "section": "weeks",
+    "language": "or",
+    "route": "sql"
+  },
+  {
+    "question": "What skills does a Technical writer need?",
+    "answer": "writing, research, editing",
+    "source": "writer",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What should a Technical writer learn?",
+    "answer": "writing, research, editing",
+    "source": "writer",
+    "section": "skills",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "Describe a practice project for a Technical writer",
+    "answer": "Write a beginner guide to a spreadsheet.",
+    "source": "writer",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "What could a Technical writer build?",
+    "answer": "Write a beginner guide to a spreadsheet.",
+    "source": "writer",
+    "section": "project",
+    "language": "en",
+    "route": "text"
+  },
+  {
+    "question": "How many weeks is the Technical writer project?",
+    "answer": "2",
+    "source": "writer",
+    "section": "weeks",
+    "language": "en",
+    "route": "sql"
+  },
+  {
+    "question": "ପ୍ରାଯୁକ୍ତିକ ଲେଖକ ପାଇଁ କେଉଁ ଦକ୍ଷତା ଦରକାର?",
+    "answer": "ଲେଖନ, ଗବେଷଣା, ସମ୍ପାଦନା",
+    "source": "writer",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ପ୍ରାଯୁକ୍ତିକ ଲେଖକ ପାଇଁ କଣ ଶିଖିବି?",
+    "answer": "ଲେଖନ, ଗବେଷଣା, ସମ୍ପାଦନା",
+    "source": "writer",
+    "section": "skills",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ପ୍ରାଯୁକ୍ତିକ ଲେଖକ ପାଇଁ ପ୍ରକଳ୍ପ",
+    "answer": "ସ୍ପ୍ରେଡସିଟ୍ ପାଇଁ ପ୍ରାରମ୍ଭିକ ଗାଇଡ୍ ଲେଖନ୍ତୁ।",
+    "source": "writer",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ପ୍ରାଯୁକ୍ତିକ ଲେଖକ ପାଇଁ ଅଭ୍ୟାସ",
+    "answer": "ସ୍ପ୍ରେଡସିଟ୍ ପାଇଁ ପ୍ରାରମ୍ଭିକ ଗାଇଡ୍ ଲେଖନ୍ତୁ।",
+    "source": "writer",
+    "section": "project",
+    "language": "or",
+    "route": "text"
+  },
+  {
+    "question": "ପ୍ରାଯୁକ୍ତିକ ଲେଖକ ପ୍ରକଳ୍ପ କେତେ ସପ୍ତାହ?",
+    "answer": "2",
+    "source": "writer",
+    "section": "weeks",
+    "language": "or",
+    "route": "sql"
+  }
+]
