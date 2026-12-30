@@ -46,9 +46,6 @@ pip install -r requirements.txt
 python engine.py
 python -m uvicorn app:app --reload
 ~~~
-
-Open http://localhost:8000 to access the application.
-
 ## Evaluation
 
 ~~~bash
